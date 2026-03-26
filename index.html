@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Redirecting…</title>
+    <meta http-equiv="refresh" content="0; url=https://qccompute.coltonhicks.com/" />
+    <link rel="canonical" href="https://qccompute.coltonhicks.com/" />
+    <script>
+      const target =
+        "https://qccompute.coltonhicks.com" +
+        window.location.pathname +
+        window.location.search +
+        window.location.hash;
+      window.location.replace(target);
+    </script>
+  </head>
+  <body>
+    <p>
+      Redirecting to
+      <a id="dest" href="https://qccompute.coltonhicks.com/">qccompute.coltonhicks.com</a>.
+    </p>
+    <script>
+      const target =
+        "https://qccompute.coltonhicks.com" +
+        window.location.pathname +
+        window.location.search +
+        window.location.hash;
+      document.getElementById("dest").href = target;
+    </script>
+  </body>
+</html>
